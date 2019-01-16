@@ -5,4 +5,4 @@
 
 * [Writing on GitHub](https://help.github.com/categories/writing-on-github/)
 
-* [About wikis](https://help.github.com/articles/about-wikis/)
+* [About GitHub Wikis](https://help.github.com/articles/about-wikis/)
