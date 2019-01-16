@@ -1,4 +1,4 @@
-# Downloading and Installing Rust
+### Downloading and Installing Rust
 
 * [rust-lang.org/tools/install](https://www.rust-lang.org/tools/install)
 
