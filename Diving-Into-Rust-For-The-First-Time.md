@@ -8,7 +8,7 @@
 
 "Rust the language knows very little about threads."
 
-[github.com/rayon-rs/rayon)](https://github.com/rayon-rs/rayon)
+[github.com/rayon-rs/rayon](https://github.com/rayon-rs/rayon)
 
 [Rayon: data parallelism in Rust](http://smallcultfollowing.com/babysteps/blog/2015/12/18/rayon-data-parallelism-in-rust/)
 
