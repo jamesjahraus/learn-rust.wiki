@@ -1,5 +1,3 @@
-### Useful Commands
-
 To create a new package directory hello, --bin executable, not library, run:
 ```
 $ cargo new --bin hello
