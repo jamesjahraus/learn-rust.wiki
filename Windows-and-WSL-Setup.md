@@ -205,5 +205,5 @@ The Ubuntu distro from the Microsoft store already includes vim 8. To setup I ha
 
 ```
 $ rm ~/.vimrc
-$ cp ~/projects/setup-wsl/.vimrc ~/.
+$ cp ~/projects/learn-rust/.vimrc ~/.
 ```
