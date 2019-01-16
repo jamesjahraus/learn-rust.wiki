@@ -4,3 +4,5 @@
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 * [Writing on GitHub](https://help.github.com/categories/writing-on-github/)
+
+* [About wikis](https://help.github.com/articles/about-wikis/)
