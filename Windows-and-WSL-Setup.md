@@ -1,5 +1,3 @@
-# Windows and WSL Setup 
-
 With the terminal feature in Visual Studio Code, it is possible to access WSL from VS Code. This enables you to create a setup where VS Code behaves like a Linux system for programming within a Windows environment. Because it is possible to edit Windows files from WSL by mounting the Windows file system, the key to this setup is to Symlink from WSL to the Windows file system (/mnt/c/dev in Linux is C:\dev in Windows).
 
 An example setup for programming in Rust illustrates how this works:
