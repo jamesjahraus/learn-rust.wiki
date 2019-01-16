@@ -1,0 +1,30 @@
+### Useful Commands
+
+To create a new package directory hello, --bin executable, not library, run:
+```
+$ cargo new --bin hello
+```
+
+
+To compile and run:
+```
+$ cargo run
+```
+
+
+To run the executable, run:
+```
+$ ./target/debug/hello
+```
+
+
+To format all files in the package, run:
+```
+$ cargo fmt
+```
+
+
+To clean up the generated target executable files, run:
+```
+$ cargo clean
+```
