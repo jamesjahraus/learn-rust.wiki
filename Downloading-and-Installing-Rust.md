@@ -1,5 +1,3 @@
-### Downloading and Installing Rust
-
 * [rust-lang.org/tools/install](https://www.rust-lang.org/tools/install)
 
 * [The Rust Programming Language - Installation](https://doc.rust-lang.org/book/ch01-01-installation.html)
