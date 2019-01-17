@@ -34,3 +34,4 @@ fn main(...
     x.cos()
 }
 ```
+_this function will return x.cos()_
