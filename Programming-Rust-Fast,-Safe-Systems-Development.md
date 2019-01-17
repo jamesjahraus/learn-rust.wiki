@@ -28,3 +28,7 @@ fn test_gcd(...
 fn main(...
 
 "If a function body ends with an expression that is _not_ followed by a semicolon, that's the function's return value."
+```rust
+    println!("evaluating cos x");
+    x.cos()
+```
