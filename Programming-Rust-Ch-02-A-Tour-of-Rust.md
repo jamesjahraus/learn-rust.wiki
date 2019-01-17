@@ -67,7 +67,8 @@ test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
 
 ### Handling Command-Line Arguments
 
+**traits**
 ```rust
-
+use std::io::Write;
+use std::str::FromStr;
 ```
-traits
