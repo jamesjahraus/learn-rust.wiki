@@ -2,9 +2,6 @@
 
 _Notes for Programming Rust Fast, Safe Systems Development._
 
-> Table of Contents
-* [Chapter 2 - A Tour of Rust](#chapter-2---a-tour-of-rust)
-
 ## Chapter 2 - A Tour of Rust
 
 ### A Simple Function
