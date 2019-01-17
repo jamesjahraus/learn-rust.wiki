@@ -1,4 +1,4 @@
-To create a new package directory hello, --bin executable, not library, run:
+#### To create a new package directory hello, --bin executable, not library, run:
 ```
 $ cargo new --bin hello
 ```
@@ -26,3 +26,9 @@ To clean up the generated target executable files, run:
 ```
 $ cargo clean
 ```
+
+
+To run all tests:
+```
+$ cargo test
+``` 
