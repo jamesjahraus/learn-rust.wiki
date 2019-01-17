@@ -1,11 +1,6 @@
 #### Diving Into Rust For The First Time
 
-
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/_jMSrMex6R0/0.jpg)](http://www.youtube.com/watch?v=_jMSrMex6R0)
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=_jMSrMex6R0
-" target="_blank"><img src="http://img.youtube.com/vi/_jMSrMex6R0/0.jpg" 
-alt="Diving Into Rust For The First Time" width="240" height="180" border="10" /></a>
 
 * Memory Safety - 30:24 "The heart of rust is the ownership and borrowing system."
 
