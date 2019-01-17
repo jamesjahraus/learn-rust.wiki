@@ -1,4 +1,4 @@
-[Diving Into Rust For The First Time](https://www.youtube.com/watch?v=_jMSrMex6R0)
+### Diving Into Rust For The First Time
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=_jMSrMex6R0
 " target="_blank"><img src="http://img.youtube.com/vi/_jMSrMex6R0/0.jpg" 
