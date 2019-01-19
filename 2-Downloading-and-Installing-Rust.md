@@ -21,6 +21,12 @@ $ rustup --version
 ```
 
 
+to upgrade rust run:
+```
+$ rustup update
+```
+
+
 [github.com/rust-lang/rustfmt](https://github.com/rust-lang/rustfmt)
 ```
 $ rustup component add rustfmt
