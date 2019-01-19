@@ -32,3 +32,9 @@ To run all tests:
 ```
 $ cargo test
 ``` 
+
+
+To read a local copy of the documentation:
+```
+$ rustup doc
+```
