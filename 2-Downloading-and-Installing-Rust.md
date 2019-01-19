@@ -21,7 +21,7 @@ $ rustup --version
 ```
 
 
-to upgrade rust run:
+to update rust run:
 ```
 $ rustup update
 ```
