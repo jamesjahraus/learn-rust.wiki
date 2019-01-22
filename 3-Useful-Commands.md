@@ -1,6 +1,6 @@
 
-| | |
-| | |
+| a | b |
+--- | --- 
 | create a new package directory hello, --bin executable, not library | $ cargo new --bin hello |
 
 
