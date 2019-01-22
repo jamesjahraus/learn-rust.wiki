@@ -1,7 +1,7 @@
 
 | **Build** | **Command** |
 --- | --- 
-| create a new package directory hello, --bin executable, not library | `$ cargo new --bin hello` |
+| create a new package, not library, use --bin flag for executable | `$ cargo new --bin hello` |
 | compile a file | `$ rustc main.rs` |
 | run the executable | `$ ./main` |
 | compile and run a project | `$ cargo run` |
