@@ -1,4 +1,6 @@
-| **Build** | **Command** |
+## Build
+
+| **Description** | **Command** |
 --- | --- 
 | compile a file | `$ rustc main.rs` |
 | run the executable | `$ ./main` |
@@ -10,7 +12,9 @@
 | clean up the generated target executable files | `$ cargo clean` |
 
 
-| **Quality** | **Command** |
+## Quality
+
+| **Description** | **Command** |
 --- | --- 
 | read a local copy of the documentation | `$ rustup doc` |
 | run all tests | `$ cargo test` |
