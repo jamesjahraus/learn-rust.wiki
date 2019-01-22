@@ -1,6 +1,6 @@
 ### Build
 
-| **Description** | **Command** |
+| **To** | **Run** |
 --- | --- 
 | compile a file | `$ rustc main.rs` |
 | run the executable | `$ ./main` |
@@ -14,7 +14,7 @@
 
 ### Quality
 
-| **Description** | **Command** |
+| **To** | **Run** |
 --- | --- 
 | read a local copy of the documentation | `$ rustup doc` |
 | run all tests | `$ cargo test` |
