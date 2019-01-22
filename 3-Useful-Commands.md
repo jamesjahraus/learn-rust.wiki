@@ -16,6 +16,12 @@ $ ./target/debug/hello
 ```
 
 
+To check code to see if it compiles, but not create an executable run:
+```
+$ cargo check
+```
+
+
 To format all files in the package, run:
 ```
 $ cargo fmt
