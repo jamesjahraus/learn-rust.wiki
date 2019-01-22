@@ -1,3 +1,10 @@
+
+| | |
+| | |
+| create a new package directory hello, --bin executable, not library | $ cargo new --bin hello |
+
+
+
 #### To create a new package directory hello, --bin executable, not library, run:
 ```
 $ cargo new --bin hello
