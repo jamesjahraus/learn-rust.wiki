@@ -1,4 +1,4 @@
-## Build
+### Build
 
 | **Description** | **Command** |
 --- | --- 
@@ -12,7 +12,7 @@
 | clean up the generated target executable files | `$ cargo clean` |
 
 
-## Quality
+### Quality
 
 | **Description** | **Command** |
 --- | --- 
