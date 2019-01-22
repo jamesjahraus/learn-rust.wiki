@@ -1,4 +1,8 @@
 [into_rust()](http://intorust.com/)
 
-### Why Rust?
+[The Rust Playground](https://play.rust-lang.org)
+
+### Hello, world!
+
+
 
