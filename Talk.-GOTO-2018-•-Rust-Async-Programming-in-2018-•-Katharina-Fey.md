@@ -1,0 +1,1 @@
+[GOTO 2018 • Rust Async Programming in 2018 • Katharina Fey](https://youtu.be/j0SIcN-Y-LA)
