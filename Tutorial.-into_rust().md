@@ -25,4 +25,4 @@ fn greet(name: String) {
 ### Ownership
 
 --- | ---
-| Non-copyable: values move from place to place. | Example: money |
+Non-copyable: values move from place to place. | Example: money
