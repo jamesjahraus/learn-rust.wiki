@@ -26,5 +26,6 @@ fn greet(name: String) {
 
 Type | Example
 --- | ---
-**Non-copyable:** values move from place to place. | money
-**Clone:** run custom code to make a copy. | strings
+**Non-copyable:** Values move from place to place. | money
+**Clone:** Run custom code to make a copy. | strings
+**Copy:** Type is implicitly copied when referenced. | integers or floating point numbers
