@@ -72,3 +72,7 @@ fn print_out(name: String) {
     // (Using only ownership transfer)
 }
 ```
+
+
+### Shared Borrows
+
